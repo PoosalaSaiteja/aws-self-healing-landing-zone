@@ -1,6 +1,6 @@
 variable "aws_region" {
   type    = string
-  default = "YOUR_REGION"
+  default = "Asia Pacific (Sydney) ap-southeast-2"
 }
 
 variable "project_name" {
