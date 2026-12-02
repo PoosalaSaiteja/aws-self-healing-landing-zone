@@ -9,7 +9,7 @@ terraform {
   backend "s3" {
     bucket  = "bucket-amm"
     key     = "landing-zone/terraform.tfstate"
-    region  = "Asia Pacific (Sydney) ap-southeast-2"
+    region  = "ap-southeast-2"
     encrypt = true
   }
 }
